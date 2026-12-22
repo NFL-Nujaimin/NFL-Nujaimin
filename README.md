@@ -26,6 +26,13 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/NFL-Nujaimin/arxiv-recommender">📚 arXiv paper recommender</a></h3>
+      Two-stage recommender over all 3.28M arXiv papers: semantic (MiniLM + FAISS) and citation-graph retrieval, a LightGBM LambdaMART ranker and SHAP "why" explanations. nDCG@10 0.251 on 4,008 held-out researchers (7× semantic search alone), 28 ms per recommendation. <a href="https://nfl-nujaimin.github.io/arxiv-recommender/">Live demo</a><br><br>
+      <code>FAISS</code> <code>LightGBM</code> <code>Sentence Transformers</code> <code>SHAP</code> <code>Recommender Systems</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NFL-Nujaimin/federated-learning-medmnist">🏥 Federated learning on medical images</a></h3>
       FedAvg vs FedProx across 10 simulated hospitals on PathMNIST, under IID and non-IID (Dirichlet) splits. Non-IID data cuts accuracy from 85.9% to 81.7%, and in the most skewed case FedProx recovers 1.3 points and halves the variance.<br><br>
