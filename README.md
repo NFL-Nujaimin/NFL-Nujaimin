@@ -26,26 +26,24 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/NFL-Nujaimin/arxiv-recommender">📚 arXiv paper recommender</a></h3>
       Two-stage recommender over all 3.28M arXiv papers: semantic (MiniLM + FAISS) and citation-graph retrieval, a LightGBM LambdaMART ranker and SHAP "why" explanations. nDCG@10 0.251 on 4,008 held-out researchers (7× semantic search alone), 28 ms per recommendation. <a href="https://nfl-nujaimin.github.io/arxiv-recommender/">Live demo</a><br><br>
       <code>FAISS</code> <code>LightGBM</code> <code>Sentence Transformers</code> <code>SHAP</code> <code>Recommender Systems</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NFL-Nujaimin/federated-learning-medmnist">🏥 Federated learning on medical images</a></h3>
       FedAvg vs FedProx across 10 simulated hospitals on PathMNIST, under IID and non-IID (Dirichlet) splits. Non-IID data cuts accuracy from 85.9% to 81.7%, and in the most skewed case FedProx recovers 1.3 points and halves the variance.<br><br>
       <code>Flower</code> <code>PyTorch</code> <code>Federated Learning</code> <code>MedMNIST</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NFL-Nujaimin/explainable-pneumonia-classifier">🩻 Explainable pneumonia classifier</a></h3>
       ResNet-18 on chest X-rays (PneumoniaMNIST, test AUC 0.976), with Grad-CAM and Integrated Gradients compared by a deletion-curve faithfulness test: Grad-CAM wins clearly (0.390 vs 0.533). <a href="https://huggingface.co/spaces/NFL-Nujaimin/explainable-pneumonia-classifier">Live demo</a><br><br>
       <code>PyTorch</code> <code>Captum</code> <code>Grad-CAM</code> <code>ONNX</code> <code>Hugging Face</code>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/NFL-Nujaimin/Forecasting-using-Machine-Learning-Algorithm">🚆 Transit ridership forecasting</a></h3>
       Forecasts daily Klang Valley public transport ridership from Malaysian open data, comparing linear regression with a Keras neural network.<br><br>
       <code>Python</code> <code>TensorFlow/Keras</code> <code>scikit-learn</code> <code>pandas</code>
