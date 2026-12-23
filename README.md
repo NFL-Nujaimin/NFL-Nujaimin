@@ -44,9 +44,9 @@
       <code>PyTorch</code> <code>Captum</code> <code>Grad-CAM</code> <code>ONNX</code> <code>Hugging Face</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/NFL-Nujaimin/Forecasting-using-Machine-Learning-Algorithm">🚆 Transit ridership forecasting</a></h3>
-      Forecasts daily Klang Valley public transport ridership from Malaysian open data, comparing linear regression with a Keras neural network.<br><br>
-      <code>Python</code> <code>TensorFlow/Keras</code> <code>scikit-learn</code> <code>pandas</code>
+      <h3><a href="https://github.com/NFL-Nujaimin/clinicconnect">🩺 ClinicConnect</a></h3>
+      Patient booking app and clinic web system for private clinics in Malaysia, covering queues, consultations, prescriptions and billing. Tested Firestore security rules protect medical records, and transactions prevent double bookings. Final-year project at UNITEN.<br><br>
+      <code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>Firestore</code> <code>Full-Stack</code>
     </td>
   </tr>
 </table>
